@@ -177,11 +177,11 @@ export default function Home() {
             </h2>
             <div className="mt-6 space-y-4">
               <ExperienceEntry
-                title="Jr. Data Analyst · Axos Bank"
-                dates="Jan 2026 – Present"
+                title="Data Analyst · Flock Freight"
+                dates="Dec 2026 – Present"
                 current
-                body="Develop and optimize SQL-driven reporting and BI solutions using SSRS, Tableau, and Excel to support commercial lending operations. Partner with stakeholders to deliver custom dashboards and analytical solutions, and automate reporting workflows with Power Automate, SQL Server, and Python. Build SQL queries, stored procedures, and reporting infrastructure, including a natural-language data discovery platform integrating Collibra metadata to accelerate enterprise report development."
-                tags="SQL Server · SSRS · Tableau · Excel · Power Automate · Python · workflow automation · business intelligence"
+                body="Write and optimize SQL in Snowflake to support reporting and ad hoc analysis for Sales, Account Management, Carrier Sales, and Operations. Partner with stakeholders to turn business questions into Sigma dashboards and dbt models for Flock’s Shared Truckload business, and own incoming analytics requests."
+                tags="SQL · Snowflake · Sigma · dbt · dashboards · reporting"
               />
               <ExperienceEntry
                 title="Mathematics Expert (Contract) · Mercor"
@@ -189,6 +189,12 @@ export default function Home() {
                 current
                 body="Curate and author advanced undergraduate and master’s-level mathematics problems, evaluate and refine AI-generated reasoning for rigor and clarity, and provide subject matter expertise to strengthen datasets powering next-generation large language models."
                 tags="AI training · dataset curation · solution validation"
+              />
+              <ExperienceEntry
+                title="Jr. Data Analyst · Axos Bank"
+                dates="Jan 2026 – Dec 2026"
+                body="Develop and optimize SQL-driven reporting and BI solutions using SSRS, Tableau, and Excel to support commercial lending operations. Partner with stakeholders to deliver custom dashboards and analytical solutions, and automate reporting workflows with Power Automate, SQL Server, and Python. Build SQL queries, stored procedures, and reporting infrastructure, including a natural-language data discovery platform integrating Collibra metadata to accelerate enterprise report development."
+                tags="SQL Server · SSRS · Tableau · Excel · Power Automate · Python · workflow automation · business intelligence"
               />
               <ExperienceEntry
                 title="Data Operations Intern · Wagner Engineering"
